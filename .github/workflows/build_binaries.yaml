@@ -1,6 +1,10 @@
 name: Build QMK firmware
 
-on: [push, workflow_dispatch]
+on:
+  push:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 0 1 * *'
 
 permissions:
   contents: write
@@ -18,3 +22,5 @@ jobs:
     uses: qmk/.github/.github/workflows/qmk_userspace_publish.yml@main
     if: always() && !cancelled()
     needs: build
+    with:
+      release_name: miryoku
