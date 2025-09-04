@@ -2,6 +2,12 @@
 
 This is a template repository which allows for an external set of QMK keymaps to be defined and compiled. This is useful for users who want to maintain their own keymaps without having to fork the main QMK repository.
 
+## Commands
+```
+qmk compile -kb crkbd -km mikeboehm
+qmk flash -kb crkbd -km mikeboehm
+```
+
 ## Howto configure your build targets
 
 1. Run the normal `qmk setup` procedure if you haven't already done so -- see [QMK Docs](https://docs.qmk.fm/#/newbs) for details.
