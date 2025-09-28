@@ -8,6 +8,7 @@
 #include "manna-harbour_miryoku.h"
 
 
+#include "oled.c"
 // Additional Features double tap guard
 
 enum {
