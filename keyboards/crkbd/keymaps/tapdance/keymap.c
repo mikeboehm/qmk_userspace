@@ -118,13 +118,13 @@ bool process_record_user(uint16_t keycode, keyrecord_t *record) {
 const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
   [0] = LAYOUT_split_3x6_3(
   //,-----------------------------------------------------.                    ,-----------------------------------------------------.
-       KC_GRV,KC_Q,    KC_W,    KC_F,    KC_P,    KC_B,                         KC_J,    KC_L,    KC_U,    KC_Y,   KC_SCLN,  KC_DEL,
+       KC_GRV,KC_Q,    KC_W,    KC_F,    KC_P,    KC_B,                         KC_J,    KC_L,    KC_U,    KC_Y,   KC_QUOT,  XXXXXXX,
   //|--------+--------+--------+--------+--------+--------|                    |--------+--------+--------+--------+--------+--------|
-      KC_TAB,    MT(MOD_LSFT,KC_A),    MT(MOD_LCTL,KC_R),    MT(MOD_LALT,KC_S),    MT(MOD_LGUI,KC_T),    KC_G,                         KC_M,    MT(MOD_LGUI | MOD_RGUI,KC_N),    MT(MOD_LALT,KC_E),    MT(MOD_LCTL | MOD_RCTL,KC_I), MT(MOD_LSFT | MOD_RSFT,KC_O), KC_QUOT,
+      KC_TAB, MT(MOD_LSFT,KC_A), MT(MOD_LCTL,KC_R), MT(MOD_LALT,KC_S), MT(MOD_LGUI,KC_T), KC_G, KC_M, MT(MOD_LGUI | MOD_RGUI,KC_N), MT(MOD_LALT,KC_E), MT(MOD_LCTL | MOD_RCTL,KC_I), MT(MOD_LSFT | MOD_RSFT,KC_O), KC_SCLN,
   //|--------+--------+--------+--------+--------+--------|                    |--------+--------+--------+--------+--------+--------|
      TD(TD_ESC_CAPS),    KC_Z,    KC_X,    KC_C,    KC_D,    TD(DANCE_V),                         KC_K,    KC_H, KC_COMM,  KC_DOT, KC_SLSH,  KC_ESC,
   //|--------+--------+--------+--------+--------+--------+--------|  |--------+--------+--------+--------+--------+--------+--------|
-                                          OSM(MOD_LGUI), OSL(1),TD(TD_SPACE),     KC_ENT, OSL(2), KC_BSPC
+                       KC_ESC, LT(1, KC_SPC), KC_TAB,     KC_ENT, LT(2, KC_BSPC), KC_DEL
                                       //`--------------------------'  `--------------------------'
 
   ),
