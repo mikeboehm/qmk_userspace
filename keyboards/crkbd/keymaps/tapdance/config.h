@@ -18,6 +18,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 #pragma once
 
+// https://docs.qmk.fm/tap_hold#tapping-term   
 #undef TAPPING_TERM
 #define TAPPING_TERM 264
 
@@ -32,13 +33,19 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 
 /* Select hand configuration */
-
+// https://docs.qmk.fm/features/split_keyboard#split-keyboard
 // #undef SPLIT_USB_DETECT
 // #define MASTER_LEFT
-
 #define SPLIT_USB_DETECT
-// #define MASTER_RIGHT
 // #define EE_HANDS
+#define SPLIT_USB_TIMEOUT 2000
+#define SPLIT_USB_TIMEOUT_POLL 10
+#define SPLIT_WATCHDOG_ENABLE
+#define SPLIT_WATCHDOG_TIMEOUT 3000
+
+
+
+
 
 // #ifdef RGBLIGHT_ENABLE
 //     #define RGBLIGHT_EFFECT_BREATHING
